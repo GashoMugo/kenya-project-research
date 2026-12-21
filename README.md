@@ -4,7 +4,7 @@ One-command researcher that finds Kenyan-viable project ideas, scores them
 against a 7-dimension rubric, enforces a viability gate, deduplicates
 proposals over 30 days, and writes the shared project backlog.
 
-Public repo: https://github.com/gashotoxic/kenya-project-research
+Public repo: https://github.com/GashoMugo/kenya-project-research
 Part of the Kenya Projects Pipeline (research stage): spec
 `~/.hermes/SHARED/kenya-projects-pipeline-spec.md`, section 4.
 
@@ -137,7 +137,7 @@ re-run dedup proof, token redaction.
 | Tier 1 check | How |
 |--------------|-----|
 | README (5-min architecture) | this file |
-| Public GitHub | https://github.com/gashotoxic/kenya-project-research |
+| Public GitHub | https://github.com/GashoMugo/kenya-project-research |
 | Prompts versioned like code | `docs/CRON-PROMPT.md` (the cron job uses this text verbatim) |
 | Tool outputs schema-validated | strict `schema.py` validation; invalid input fails the run |
 | Retries with backoff | `notify.py` retries 3x with 1/2/4s backoff |
